@@ -7,6 +7,10 @@ public class FirstClass {
 
 	}
 	
+	public static void addedNewmethodInIDE() {
+		System.out.println("Added new method in IDE");
+	}
+	
 	
 
 }
