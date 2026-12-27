@@ -14,6 +14,10 @@ public class FirstClass {
 		System.out.println("Added new method in IDE");
 	}
 	
+	public static void sameMethods() {
+		System.out.println("IDE method");
+	}
+	
 	
 
 }
