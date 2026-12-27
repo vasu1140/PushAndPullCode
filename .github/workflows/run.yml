@@ -18,7 +18,7 @@ jobs:
           java-version: '21'
 
       - name: Compile Java
-        run: javac -d out src/Secondpackage/AClass.java
+        run: javac -d out src/SecondPackage/AClass.java
 
       - name: Execute Java
         run: java -cp out SecondPackage.AClass
