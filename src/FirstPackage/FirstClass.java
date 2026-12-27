@@ -15,9 +15,9 @@ public class FirstClass {
 	}
 	
 	public static void sameMethods() {
+
 		System.out.println("IDE method");
 	}
-	
-	
+
 
 }
