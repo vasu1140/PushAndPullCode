@@ -1,0 +1,24 @@
+name: Execute Java Main Method
+
+on:
+  workflow_dispatch:
+
+jobs:
+  execute-java:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+		  - name: Compile Java
+		          run: javac -d out src/SecondClass/AClass.java
+
+		        - name: Execute Java
+		          run: java -cp out SecondPackage.AClass
