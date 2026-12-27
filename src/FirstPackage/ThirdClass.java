@@ -10,5 +10,5 @@ public class ThirdClass{
 	    System.out.println("Added in IDE");
 	  }
   
-  
+
 }
