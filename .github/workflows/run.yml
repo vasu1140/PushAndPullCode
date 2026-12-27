@@ -17,8 +17,8 @@ jobs:
           distribution: temurin
           java-version: '21'
 
-		  - name: Compile Java
-		          run: javac -d out src/SecondClass/AClass.java
+      - name: Compile Java
+        run: javac -d out src/SecondClass/AClass.java
 
-		        - name: Execute Java
-		          run: java -cp out SecondPackage.AClass
+      - name: Execute Java
+        run: java -cp out SecondPackage.AClass
